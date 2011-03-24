@@ -12,3 +12,5 @@ spec/test.log
 *.swp
 .rvmrc
 .bundle
+config.bat
+node_modules
