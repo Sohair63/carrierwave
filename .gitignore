@@ -13,5 +13,3 @@ spec/test.log
 .rvmrc
 .bundle
 Gemfile.lock
-config.bat
-node_modules
