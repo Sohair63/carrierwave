@@ -17,5 +17,3 @@ spec/tmp
 .bundle
 Gemfile.lock
 gemfiles/*.lock
-config.bat
-node_modules
